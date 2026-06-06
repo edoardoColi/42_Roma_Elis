@@ -1,6 +1,6 @@
 # 42cursus
 Febbraio 2025 - now  
-*Roma, Via Sandro Sandi 81*  
+*Roma, Via Sandro Sandri 81*  
   
 |Progetto|Percentuale Completamento|Valore|Linguaggio|
 |:------:|:-----------------------:|:----:|:--------:|
