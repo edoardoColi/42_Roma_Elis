@@ -8,7 +8,7 @@ Febbraio 2025 - now
 |Startup Experience|0%|63000 XP||
 |Work Experience II|0%|63000 XP||
 |cc1|0%|50000 XP||
-|Work Experience I|100% :heavy_check_mark:|42000 XP||
+|Work Experience I|125% :heavy_check_mark:|42000 XP||
 |Part_Time I|0%|42000 XP||
 |kfs-5|0%|35700 XP||
 |death|0%|35700 XP||
